@@ -1,8 +1,8 @@
 ## Arguments
 
-public startAngle: Integer
-public speed: Integer
-public color: Enum ["blue", "green", "magenta"]
+* public startAngle: Integer
+* public speed: Integer
+* public color: Enum ["blue", "green", "magenta"]
 
 ## Methods
 
