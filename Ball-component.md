@@ -1,8 +1,9 @@
-## Arguments
+## Class variables
 
 * public startAngle: Integer
 * public speed: Integer
 * public color: Enum ["blue", "green", "magenta"]
+* private angle: Integer
 
 ## Methods
 
