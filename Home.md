@@ -2,6 +2,9 @@
 This is a demo application using AngularJS and bootstrap.
 
 ## Requirements
+
+### UI
+
 Application has three panels
 * Start demo panel
 * Settings panel
