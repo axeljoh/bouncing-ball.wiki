@@ -21,3 +21,4 @@ Ball starts with set speed from the middle of the left side of the panel, 0 angl
 ## Implementation
 
 ### Components
+* [[Ball component]]
